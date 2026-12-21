@@ -1,0 +1,4 @@
+max_length,stride,examples,windows,windows/example,ok,mid_token_start,mid_token_end,outside_window,examples_with_>=1_window_containing_answer,pct_examples_answer_lost,roundtrip_norm_match(3000ex)
+128,42,20000,36885,1.844,22776,62,98,13949,19998,0.01,3633/3651
+256,85,20000,21717,1.086,20172,57,92,1396,20000,0.0,3092/3106
+384,128,20000,20164,1.008,19879,57,91,137,20000,0.0,2998/3012

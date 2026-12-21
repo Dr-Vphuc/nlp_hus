@@ -1,0 +1,9 @@
+condition,avg_ctx_words,EM,F1,dEM_vs_original
+original,137,65.93,76.22,0.0
+shuffle sentences,137,63.8,74.46,-2.13
++1 distractor (cùng bài),162,65.33,75.68,-0.6
++3 distractor (cùng bài),212,64.8,75.31,-1.13
++6 distractor (cùng bài),285,63.0,73.08,-2.93
++1 distractor (bài khác),162,65.4,75.66,-0.53
++3 distractor (bài khác),211,63.4,74.61,-2.53
++6 distractor (bài khác),287,62.87,73.34,-3.06

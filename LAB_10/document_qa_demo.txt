@@ -1,0 +1,70 @@
+
+[hanoi.txt] Q: When was Hanoi renamed?
+   A: '1831'  (p=0.837, chars 378-382)
+   ... Thai To. The city was renamed Hanoi in 1831 under the Nguyen dynasty. During the Fr...
+   top-3: '1831'(0.84); 'in 1831'(0.06); '1831 under the Nguyen dynasty. During the French colonial period Hanoi became the capital of French Indochina in 1902'(0.03)
+
+[hanoi.txt] Q: Which river flows through Hanoi?
+   A: 'Red River'  (p=0.757, chars 114-123)
+   ... The city lies on the right bank of the Red River, and several smaller lakes, including H...
+   top-3: 'Red River'(0.76); 'Red'(0.12); 'the Red River'(0.07)
+
+[hanoi.txt] Q: How many people live in Hanoi?
+   A: '8.2 million'  (p=0.702, chars 552-563)
+   ...ulation of Hanoi was estimated at about 8.2 million people. The Temple of Literature, built...
+   top-3: '8.2 million'(0.70); '8.2 million people'(0.12); 'about 8.2 million'(0.06)
+
+[hanoi.txt] Q: Where is the Temple of Literature?
+   A: 'Dong Da district'  (p=0.654, chars 631-647)
+   ...ature, built in 1070, is located in the Dong Da district and is regarded as the first national u...
+   top-3: 'Dong Da district'(0.65); 'the Dong Da district'(0.14); 'in the Dong Da district'(0.05)
+
+[hanoi.txt] Q: What is the capital of Japan?
+   A: 'Hanoi is the capital of Vietnam'  (p=0.373, chars 0-31)
+   ...Hanoi is the capital of Vietnam and its second-largest city by populati...
+   top-3: 'Hanoi is the capital of Vietnam'(0.37); 'Vietnam'(0.25); 'Hanoi'(0.20)
+
+[transformer.txt] Q: Who introduced the Transformer architecture?
+   A: 'researchers at Google'  (p=0.441, chars 62-83)
+   ...eep learning architecture introduced by researchers at Google in the 2017 paper "Attention Is All You...
+   top-3: 'researchers at Google'(0.44); 'Google'(0.28); 'researchers'(0.03)
+
+[transformer.txt] Q: In what year was the Transformer introduced?
+   A: '2017'  (p=0.635, chars 91-95)
+   ...roduced by researchers at Google in the 2017 paper "Attention Is All You Need". Unli...
+   top-3: '2017'(0.64); '2018'(0.03); '2017 paper "Attention Is All You Need"'(0.00)
+
+[transformer.txt] Q: What does self-attention compute?
+   A: 'model dependencies between positions'  (p=0.391, chars 260-296)
+   ...arallel and relies on self-attention to model dependencies between positions. Self-attention computes, for every tok...
+   top-3: 'model dependencies between positions'(0.39); 'model dependencies between positions. Self-attention computes, for every token, a weighted sum of the value vectors of all tokens'(0.08); 'dependencies between positions'(0.07)
+
+[transformer.txt] Q: Which model is trained with masked language modeling?
+   A: 'next sentence prediction. GPT models'  (p=0.128, chars 745-781)   [CANH BAO: confidence thap - co the khong co dap an trong tai lieu]
+   ...ained with masked language modeling and next sentence prediction. GPT models, developed by OpenAI, use only the deco...
+   top-3: 'next sentence prediction. GPT models'(0.13); 'GPT models'(0.12); 'next sentence prediction'(0.10)
+
+[transformer.txt] Q: Who won the 2022 World Cup?
+   A: 'Google'  (p=0.002, chars 630-636)   [CANH BAO: confidence thap - co the khong co dap an trong tai lieu]
+   ...ion about word order. BERT, released by Google in 2018, uses only the encoder stack of...
+   top-3: 'Google'(0.00); 'Google in 2018'(0.00); 'researchers at Google in the 2017 paper "Attention Is All You Need".'(0.00)
+
+[faq_refund.txt] Q: How many days do I have to request a refund?
+   A: '30 days'  (p=0.388, chars 47-54)
+   ...policy. You may request a refund within 30 days of the delivery date, provided the prod...
+   top-3: '30 days'(0.39); '30'(0.28); '30 days of the delivery date'(0.13)
+
+[faq_refund.txt] Q: Who pays the return shipping cost?
+   A: 'The customer'  (p=0.542, chars 207-219)
+   ...ustomer support with your order number. The customer is responsible for the return shipping ...
+   top-3: 'The customer'(0.54); 'The customer is responsible for the return shipping cost unless the product arrived damaged or defective'(0.08); 'customer'(0.07)
+
+[faq_refund.txt] Q: How long does a refund take to appear?
+   A: '30 days'  (p=0.258, chars 47-54)   [CANH BAO: confidence thap - co the khong co dap an trong tai lieu]
+   ...policy. You may request a refund within 30 days of the delivery date, provided the prod...
+   top-3: '30 days'(0.26); '5 to 7 business days'(0.09); '30 days of the delivery date'(0.09)
+
+[faq_refund.txt] Q: Can I return a digital product?
+   A: 'gift cards'  (p=0.075, chars 503-513)   [CANH BAO: confidence thap - co the khong co dap an trong tai lieu]
+   ...al payment method. Digital products and gift cards cannot be returned or refunded after th...
+   top-3: 'gift cards'(0.07); 'gift cards cannot be returned or refunded after they have been downloaded or redeemed'(0.06); 'after they have been downloaded or redeemed'(0.02)

@@ -1,0 +1,4 @@
+max_length,ms_per_step(bs=32),steps_per_epoch,windows_per_example,est_compute_min_for_2_epochs
+128,148,1001,2.13,4.9
+256,269,518,1.1,4.6
+384,388,474,1.01,6.1

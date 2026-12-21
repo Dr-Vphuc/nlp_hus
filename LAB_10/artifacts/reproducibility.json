@@ -1,0 +1,21 @@
+{
+ "Model": "distilbert-base-uncased + qa_outputs (Linear 768→2)",
+ "Tokenizer": "distilbert-base-uncased (fast, WordPiece, lowercase)",
+ "Dataset": "SQuAD v1.1 (rajpurkar/squad)",
+ "Train split": "15000 examples từ SQuAD train (tách theo title khỏi val)",
+ "Validation split": "2000 examples từ SQuAD train (các bài viết khác train)",
+ "Test split": "SQuAD v1.1 validation chính thức (10,570 examples)",
+ "Max sequence length": "128 / 256 / 384 (model chính 384)",
+ "Stride": "42 / 85 / 128 (model chính 128)",
+ "Batch size": 32,
+ "Learning rate": 5e-05,
+ "Epochs": 2,
+ "Optimizer": "AdamW (wd 0.01, warmup 0.1, linear decay, grad clip 1.0, fp16 AMP)",
+ "Random seed": 42,
+ "Hardware": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+ "Training time (s)": {
+  "128": 1509.0,
+  "256": 7792.8,
+  "384": 806.8
+ }
+}
